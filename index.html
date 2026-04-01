@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clothing Store</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background:#0a0f1f;
+    color:white;
+    font-family:Arial;
+}
+.logo{
+    color:#00c3ff;
+    font-weight:bold;
+}
+.hero{
+height:60vh;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1521334884684-d80222895322");
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+.title{
+    font-size:3rem;
+    animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+from{text-shadow:0 0 10px #00c3ff;}
+to{text-shadow:0 0 30px #7b2cff;}
+}
+.btn-3d{
+padding:10px 20px;
+background:linear-gradient(45deg,#007bff,#7b2cff);
+border:none;color:white;border-radius:10px;
+box-shadow:0 5px 0 #003f7f;
+transition:0.2s;
+}
+.btn-3d:hover{
+    transform:translateY(-3px);
+}
+.btn-3d:active{
+    transform:translateY(3px);
+    box-shadow:0 2px 0 #003f7f;
+}
+.product-card{
+background:#111a2e;
+border:none;
+border-radius:15px;
+transition:0.4s;
+}
+.product-card:hover{
+transform:scale(1.05) rotateX(5deg);
+}
+.product-card img{
+    border-radius:15px 15px 0 0;
+    width:100%;
+    height:250px;
+    object-fit:contain;
+    object-position:center;
+    display:block;
+    background:#0a0f1f;
+}
+h2{
+    color:#00c3ff;
+}
+.card-body h6,
+.card-body p {
+    color: white;
+    font-weight: bold;
+}
+.navbar {
+    box-shadow: 0 5px 20px rgba(0, 123, 255, 0.4);
+}
+.logo:hover {
+    transform: scale(1.1);
+}
+.navbar h6:hover {
+    color:#00c3ff;
+}
+.hi{
+    font-size:1.25rem;
+    animation:glow 2s infinite alternate;
+}
+.special-badge{
+    display:inline-block;
+    background:linear-gradient(45deg,#ff6b00,#ffa500);
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:0.75rem;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+.special-collection-title{
+    color:#ff6b00;
+    font-size:1.5rem;
+    font-weight:bold;
+    margin-top:30px;
+    margin-bottom:20px;
+}
+.subcategory-title{
+    color:#00c3ff;
+    font-size:1.25rem;
+    font-weight:bold;
+    margin-top:25px;
+    margin-bottom:15px;
+    border-left:4px solid #00c3ff;
+    padding-left:10px;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-black px-4">
+    <div class="w-100 d-flex align-items-center">
+        
+        <h2 class="logo mb-0">Fashion Icon</h2>
+
+        <div class="d-flex gap-4 ms-auto">
+            <h6 class="mb-0">Home</h6>
+            <h6 class="mb-0">Shop</h6>
+            <h6 class="mb-0">About</h6>
+            <h6 class="mb-0">Contact</h6>
+            <h6 class="mb-0">🛒</h6>
+        </div>
+
+    </div>
+</nav>
+
+<div class="hero">
+<div>
+<h1 class="title">Welcome to Fashion Icon</h1>
+<p class="hi">Trendy • Stylish • Affordable</p>
+</div>
+</div>
+
+<div>
+<h2 class="special-collection-title">⭐ Special Collection</h2><br>
+<div class="row g-4">
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <div class="special-badge">SPECIAL</div>
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_1050,h_1050/global/633161/02/fnd/IND/fmt/png/Scuderia-Ferrari-HP-Monza-Men's-Tee">
+        <div class="card-body text-center">
+            <h6>T-Shirt</h6>
+            <p>₹1,245</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <div class="special-badge">SPECIAL</div>
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_1050,h_1050/global/630485/02/fnd/IND/fmt/png/Scuderia-Ferrari-Race-Colour-Splash-Motorsport-Men's-Hoodie">
+        <div class="card-body text-center">
+            <h6>Hoodie</h6>
+            <p>₹3,320</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <div class="special-badge">SPECIAL</div>
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_1050,h_1050/global/630486/02/fnd/IND/fmt/png/Scuderia-Ferrari-Race-Colour-Splash-Motorsport-Men's-Shorts">
+        <div class="card-body text-center">
+            <h6>Shorts</h6>
+            <p>₹1,494</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+</div>
+<h2 class="mt-5 fst-italic">Our Collection</h2><br>
+<h3 class="subcategory-title">Shirts</h3><div class="row g-4">
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <img src="https://assets.myntassets.com/w_360,q_50,,dpr_2,fl_progressive,f_webp/assets/images/31472271/2025/2/21/7cbe9410-a9b3-460c-adeb-f17b4546eedc1740148775321-Campus-Sutra-Men-Comfort-Opaque-Checked-Casual-Shirt-8181740-1.jpg">
+        <div class="card-body text-center">
+            <h6>Casual Shirt</h6>
+            <p>₹1,660</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <img src="https://5.imimg.com/data5/KS/DP/MY-43691381/green-button-up-shirt-mens-teal-shirts-for-guys-china-500x500.jpg">
+        <div class="card-body text-center">
+            <h6>Formal Shirt</h6>
+            <p>₹2,490</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<h3 class="subcategory-title">Jeans</h3>
+<div class="row g-4">
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <img src="https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/218472s.jpg?im=Resize,width=750">
+        <div class="card-body text-center">
+            <h6>Blue Jeans</h6>
+            <p>₹2,905</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <img src="https://pantproject.com/cdn/shop/files/DSC6905.jpg?v=1764013972&width=1080">
+        <div class="card-body text-center">
+            <h6>Black Jeans</h6>
+            <p>₹2,750</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<h3 class="subcategory-title">Jackets</h3>
+<div class="row g-4">
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1548883354-94bcfe321cbb?w=800">
+        
+        <div class="card-body text-center">
+            <h6>Winter Jacket</h6>
+            <p>₹4,150</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+    <div class="card product-card">
+        <img src="https://www.urbanofashion.com/cdn/shop/files/jakt-denimball-lblue_46136317-13f5-4a48-b128-4893e6bc9b90.jpg?v=1758334769">
+        <div class="card-body text-center">
+            <h6>Denim Jacket</h6>
+            <p>₹4,565</p>
+            <select class="form-select form-select-sm mb-2"><option value="">Select Size</option>
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option></select>
+            <button class="btn-3d">Buy</button>
+        </div>
+    </div>
+</div>
+
+</div>
+
+</div>
+
+<footer class="text-center p-3 bg-black">
+<p>&copy 2026 Fashion Icon</p>
+</footer>
+
+</body>
+</html>
